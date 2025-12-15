@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover the Philippines</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: #f4f9ff;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0066cc, #00aaff);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      animation: fadeIn 1.5s;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #004080;
+      flex-wrap: wrap;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 15px 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    nav button:hover, nav button.active {
+      background: #007bff;
+    }
+
+    section {
+      display: none;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: fadeIn 0.7s;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #004080;
+      text-align: center;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.7;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+</body>
+</html>
+<body>
+
+  <header>
+    <h1>Discover the Philippines</h1>
+    <p>Explore the beauty, culture, and delicious food of the Pearl of the Orient Seas</p>
+  </header>
+
+  <nav>
+    <button class="active" onclick="showSection('about')">About</button>
+    <button onclick="showSection('food')">Food</button>
+    <button onclick="showSection('culture')">Culture</button>
+    <button onclick="showSection('places')">Places</button>
+    <!-- ✅ New button added -->
+    <button onclick="showSection('members')">Members</button>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="active">
+    <h2>About the Philippines</h2>
+    <p>
+      The Philippines is an archipelago located in Southeast Asia, made up of more than 7,600 islands. Its capital city is Manila, while Quezon City is the most populous. The country has two official languages, Filipino and English, which makes communication easy for both locals and visitors. Known for its stunning beaches such as Boracay, Palawan, and Siargao, the Philippines is a popular destination for travelers. It has a tropical climate with warm weather all year round. Filipino culture is a unique blend of Malay, Spanish, American, and Chinese influences. Filipinos are known for being hospitable, cheerful, and family-oriented. Colorful festivals like Sinulog, Ati-Atihan, and Pahiyas reflect the joyful spirit of the people. The nation’s economy continues to grow through tourism, agriculture, and business process outsourcing. Rich in natural resources and breathtaking scenery, the Philippines is a country filled with pride, beauty, and vibrant traditions.
+    </p>
+    <img src="Screenshot_20251215_075356.jpg" alt="Map of the Philippines">
+  </section>
+
+  <!-- Food Section -->
+  <section id="food">
+    <h2>Famous Filipino Foods</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Adobo</h3>
+        <p>A savory dish made with chicken or pork marinated in soy sauce, vinegar, garlic, and spices — known as the unofficial national dish.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Chicken_adobo.jpg" alt="Adobo">
+        <a href="https://youtu.be/e0Yjljw2awA?si=YeKhQRQ4-hy0Fhtm" target="_blank">Visit website</a>
+      </div>
+      <div class="card">
+        <h3>Sinigang</h3>
+        <p>A sour soup made with tamarind and vegetables, served with pork, shrimp, or fish — perfect comfort food for rainy days.</p>
+        <img src="Screenshot_20251215_070809.jpg" alt="Sinigang">
+        <a href="https://youtu.be/Vuk3wly8mxQ?si=25ZCQbBn2MEca29x" target="_blank">Visit website</a>
+      </div>
+      <div class="card">
+        <h3>Lechon</h3>
+        <p>A whole roasted pig with crispy skin and tender meat, often served during fiestas and special occasions.</p>
+        <img src="Screenshot_20251215_070739.jpg" alt="Lechon">
+        <a href="https://youtu.be/mC-yLKgby2Q?si=XwnyPikO8iFLkgw3" target="_blank">Visit website</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Culture Section -->
+  <section id="culture">
+    <h2>Philippine Culture</h2>
+    <p>
+      Philippine culture is a vibrant blend of Eastern and Western influences shaped by centuries of history and tradition. Family is at the heart of Filipino life, and respect for elders is deeply practiced through gestures like “mano po.” Filipinos are known for their strong sense of community, often helping one another through the spirit of bayanihan. Religion also plays a major role, with most Filipinos being Christians who celebrate events like Christmas and Holy Week with great devotion. Music and dance are essential parts of Filipino expression, from traditional folk dances to modern pop and karaoke. Festivals such as Sinulog, Ati-Atihan, and Pahiyas showcase colorful costumes, lively parades, and cheerful celebrations. Filipino art, crafts, and literature reflect creativity and deep appreciation for beauty and nature. Hospitality is a defining trait, as Filipinos warmly welcome guests and make them feel at home.
+    </p>
+    <img src="Screenshot_20251215_070848.jpg" alt="Sinulog Festival">
+    <a href="https://youtu.be/jJs2rdGEyd4?si=GhiTaMR1FjZbGgv_" target="_blank">Visit website</a>
+  </section>
+
+  <!-- Places Section -->
+  <section id="places">
+    <h2>Top Tourist Destinations</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Boracay Island</h3>
+        <p>Famous for its white sand beaches and exciting nightlife, Boracay is one of the world’s top island destinations.</p>
+        <img src="Screenshot_20251215_074505.jpg">
+        <a href="https://youtu.be/b7LSsKsJGHY?si=4AcniqTHuZw1wleJ" target="_blank">Visit website</a>
+      </div>
+      <div class="card">
+        <h3>Palawan</h3>
+        <p>Home to the world-famous Puerto Princesa Underground River and the breathtaking lagoons of El Nido.</p>
+        <img src="Screenshot_20251215_074534.jpg">
+        <a href="https://youtu.be/U-U3yE6dyXA?si=-PywwW6qNYjaTLFg" target="_blank">Visit website</a>
+      </div>
+      <div class="card">
+        <h3>Baguio City</h3>
+        <p>Known as the “Summer Capital of the Philippines,” Baguio offers cool mountain air and scenic views.</p>
+        <img src="Screenshot_20251215_074602.jpg" alt="Baguio City">
+        <a href="https://youtu.be/0QO88x3lJVc?si=xH1Cc4dXhIt4n-ml" target="_blank">Visit website</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ New Members Section -->
+  <section id="members">
+    <h2>Group Members</h2>
+    <p>Meet the creators of this website project:</p>
+    <ul style="list-style:none; padding:0; text-align:center; font-size:1.1em;">
+      <li>Jhon Cris Magbanua
+      <img src="Screenshot_20251215_075705.jpg" alt="facebook account"></li>
+      <li> Eldrian Maguad
+      <img src="Screenshot_20251215_080604.jpg" alt=></li>
+      <li>John carlo C Berdaje
+      <img src="Screenshot_20251215_080513.jpg" alt=</li>
+      <<ul>
+        <li>Jemilyn Mactal
+      <img src="Screenshot_20251215_085043.jpg" alt="facebook account"></li>
+      <li>Maitha Prajes
+      <img src="Screenshot_20251215_085113.jpg" alt="facebook account"></li>
+<img src="Screenshot_20251215_081111.jpg" alt="Philippine Flag">
+  </section>
+
+  <footer>
+    <p>© Website Page | Group Members: Magbanua, Maguad, Berdaje, Mactal, Maitha</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('section');
+      const buttons = document.querySelectorAll('nav button');
+
+      sections.forEach(section => section.classList.remove('active'));
+      buttons.forEach(btn => btn.classList.remove('active'));
+
+      document.getElementById(id).classList.add('active');
+      event.target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
